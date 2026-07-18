@@ -1,0 +1,23 @@
+import axios from "axios";
+
+const cloudName = "atkxhjsv";
+const uploadPreset = "findora_upload";
+const uploadUrl = `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`;
+
+class CloudinaryService {
+
+    async upload(image) {
+
+        let formData = new FormData();
+
+        formData.append("file", image);
+        formData.append("upload_preset", uploadPreset);
+
+        const result = await axios.post(uploadUrl, formData);
+
+        return result.data.secure_url;
+    }
+
+}
+
+export default new CloudinaryService();
