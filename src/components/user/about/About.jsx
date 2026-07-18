@@ -12,7 +12,7 @@ export default function About() {
                                 data-wow-delay="0.3s"
                                 data-wow-offset={0}
                             >
-                                <h1>About</h1>
+                                <h1>Aboutds</h1>
                                 <ul>
                                     <li>
                                         <a href="index.html">Home</a>
