@@ -25,7 +25,7 @@ export default function ManageCategories(){
             <li>
               <Link to="manage/category">ManageCategory</Link>
             </li>
-            <li> / Manage Categories</li>
+            <li> / Manage Category</li>
           </ul>
         </div>
         {/* //.HERO-TEXT */}
@@ -251,8 +251,9 @@ export default function ManageCategories(){
       />
       <span>Category</span>
     </div>
-
-    <i className="fa fa-folder" />
+ 
+ 
+     <i className="fa fa-folder" />
     <i className="fa fa-folder" />
     <i className="fa fa-folder" />
     <i className="fa fa-folder" />
